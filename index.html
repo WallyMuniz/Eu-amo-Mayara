@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>Sistema do Amor — Mayara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,600;0,800;1,400&family=Playfair+Display:ital,wght@0,600;0,800;1,500;1,700&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<canvas id="hearts-bg" aria-hidden="true"></canvas>
+
+<main>
+  <!-- ============ HERO / LOGIN ============ -->
+  <header class="hero">
+    <div>
+      <div class="sys-tag">sistema_do_amor.exe · v∞.0</div>
+      <h1>Um sistema feito<br>para você, <span class="name">Mayara</span> <span class="heart">♥</span></h1>
+      <p class="hero-sub">Eu programo sistemas para todo mundo. Este aqui eu programei para mostrar uma coisa que nenhum sistema meu conseguiu medir até hoje: <code>o quanto eu te amo</code>. Faz login, amor — a senha só você tem.</p>
+
+      <div class="window" role="region" aria-label="Login do coração">
+        <div class="win-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="win-title">login_do_coração — acesso restrito</span>
+        </div>
+        <div class="win-body">
+          <div class="login-row"><span class="k">usuária:</span><span class="v">Mayara Silva</span><span class="hint">única com acesso</span></div>
+          <div class="login-row"><span class="k">senha:</span><span class="v">••••••••••</span><span class="hint">é o meu coração</span></div>
+          <div class="login-row"><span class="k">permissão:</span><span class="v" style="color:var(--rose2)">dona de tudo ♥</span><span class="hint">nível máximo</span></div>
+          <div class="status-line"><span class="pulse"></span><span id="boot-status">sistema pronto. aguardando você apertar o botão…</span></div>
+          <button class="btn-run" id="btn-run" type="button">▶ Executar sistema <span class="mono">amor.run()</span></button>
+        </div>
+      </div>
+    </div>
+
+    <figure class="polaroid">
+      <span class="tape" aria-hidden="true"></span>
+      <div class="frame">
+        <img src="assets/foto-1.jpg" alt="Wally e Mayara abraçados e sorrindo" />
+        <figcaption>// nós dois. <b>meu lugar favorito</b> no mundo ♥</figcaption>
+      </div>
+    </figure>
+  </header>
+
+  <!-- ============ CÓDIGO + MEDIDOR ============ -->
+  <section id="execucao" aria-label="Execução do sistema">
+    <div class="sec-head">
+      <div class="fn">function executarAmor() {</div>
+      <h2>O código por trás do sentimento</h2>
+      <p>Toda vez que eu tento colocar o que sinto em código, acontece a mesma coisa. Aperta o botão lá em cima e olha o que o sistema faz:</p>
+    </div>
+
+    <div class="term" id="term">
+      <div class="win-bar">
+        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+        <span class="win-title">amor.js — Wally escreveu, Mayara inspirou</span>
+      </div>
+      <div class="term-body" id="term-body" aria-live="polite"><span class="term-idle">// aguardando execução… aperta o botão “Executar sistema” ♥</span><span class="caret"></span></div>
+      <div class="console-out" id="console-out" aria-live="polite"></div>
+    </div>
+
+    <div class="meter-wrap" id="meter-wrap">
+      <div class="meter-top">
+        <span class="meter-label">medidor oficial de amor</span>
+        <span class="meter-pct" id="meter-pct">0%</span>
+      </div>
+      <div class="meter-track crack" id="meter-track">
+        <div class="meter-fill" id="meter-fill"></div>
+      </div>
+      <div class="meter-scale"><span>0%</span><span>50%</span><span>100% (máximo do sistema)</span><span>∞</span></div>
+      <div class="meter-msg" id="meter-msg">status: aguardando medição…</div>
+    </div>
+  </section>
+
+  <!-- ============ MOTIVOS ============ -->
+  <section aria-label="Motivos">
+    <div class="sec-head">
+      <div class="fn">const motivos = [ … ] // clica em cada um</div>
+      <h2>Alguns dos motivos</h2>
+      <p>O sistema tentou listar todos, mas a lista não coube na memória. Estes são só os primeiros que ele conseguiu carregar:</p>
+    </div>
+    <div class="motivos-grid" id="motivos-grid"></div>
+    <div class="motivos-progress" id="motivos-progress">motivos descobertos: <b>0 de 6</b> — e contando para sempre…</div>
+  </section>
+
+  <!-- ============ CONTADOR ============ -->
+  <section aria-label="Contador de te amo">
+    <div class="sec-head">
+      <div class="fn">while (true) { dizerTeAmo(); }</div>
+      <h2>O contador que nunca para</h2>
+      <p>Este botão conta quantas vezes eu te amo. Pode apertar quantas vezes quiser — ele foi feito para nunca chegar no fim.</p>
+    </div>
+    <div class="counter-card">
+      <div>
+        <div class="counter-num"><span id="counter-num">0</span> <small>× te amo</small></div>
+        <p class="counter-msg" id="counter-msg">Aperta o coração, amor. Cada clique é um <b>“te amo”</b> meu — e eu tenho um estoque infinito deles para você.</p>
+      </div>
+      <button class="big-heart" id="big-heart" type="button" aria-label="Apertar para contar mais um te amo">♥<span class="lbl">APERTA AQUI</span></button>
+    </div>
+  </section>
+
+  <!-- ============ GALERIA ============ -->
+  <section aria-label="Nossas fotos">
+    <div class="sec-head">
+      <div class="fn">// arquivos mais importantes do sistema</div>
+      <h2>Provas registradas</h2>
+      <p>Dois arquivos que o sistema guarda com backup em todos os lugares: no celular, na memória e no coração.</p>
+    </div>
+    <div class="gallery">
+      <figure class="shot">
+        <img src="assets/foto-1.jpg" alt="Wally de camiseta branca abraçado com Mayara de vestido preto, os dois sorrindo" loading="lazy" />
+        <figcaption><span class="com">// arquivo: nos_dois.jpg</span><br><b>Você encostada em mim</b> e eu com o sorriso de quem ganhou na loteria. Porque ganhei: ganhei você.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/foto-2.jpg" alt="Mayara sorrindo para a câmera em um restaurante" loading="lazy" />
+        <figcaption><span class="com">// arquivo: meu_amor.jpg</span><br>Esse sorrisinho aí? <b>É o meu ponto fraco oficial.</b> O sistema inteiro trava quando você sorri assim.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ NOSSA HISTÓRIA / CHANGELOG DO AMOR ============ -->
+  <section aria-label="Nossa história">
+    <div class="sec-head">
+      <div class="fn">// changelog do amor — cada versão, um capítulo nosso</div>
+      <h2>Nossa história</h2>
+      <p>Todo sistema tem um histórico de versões. O nosso começou em outubro de 2016 — e, desde então, cada atualização só deixou tudo mais bonito. Clica em cada marco, amor:</p>
+    </div>
+
+    <ol class="timeline" id="timeline">
+      <li class="tl-item" tabindex="0">
+        <span class="tl-dot" aria-hidden="true">♥</span>
+        <div class="tl-card">
+          <div class="tl-meta"><span class="tl-date">outubro de 2016</span><span class="tl-ver">v1.0 · lançamento</span></div>
+          <h3>O mês mais feliz da minha vida</h3>
+          <p>“Outubro de 2016 foi o mês mais feliz da minha vida, porque iniciei um ciclo que vai durar para o resto da minha vida.”</p>
+        </div>
+      </li>
+
+      <li class="tl-item" tabindex="0">
+        <span class="tl-dot" aria-hidden="true">♥</span>
+        <div class="tl-card">
+          <div class="tl-meta"><span class="tl-date">30 de outubro de 2016</span><span class="tl-ver">v1.1 · commit inicial</span></div>
+          <h3>Começamos a namorar</h3>
+          <p>Dia 30 de outubro de 2016 começamos a namorar — e o sistema nunca mais foi o mesmo.</p>
+        </div>
+      </li>
+
+      <li class="tl-item" tabindex="0">
+        <span class="tl-dot" aria-hidden="true">♥</span>
+        <div class="tl-card">
+          <div class="tl-meta"><span class="tl-date">11 de dezembro de 2020</span><span class="tl-ver">v2.0 · grande atualização</span></div>
+          <h3>O pedido</h3>
+          <p>Dia 11 de dezembro de 2020 pedi ela em casamento no Sí Señor.</p>
+        </div>
+      </li>
+
+      <li class="tl-item" tabindex="0">
+        <span class="tl-dot" aria-hidden="true">♥</span>
+        <div class="tl-card">
+          <div class="tl-meta"><span class="tl-date">12 de dezembro de 2021</span><span class="tl-ver">v3.0 · versão oficial</span></div>
+          <h3>Casamos</h3>
+          <p>Em 12 de dezembro de 2021 casamos. A partir daí, sem prazo de validade: para sempre.</p>
+        </div>
+      </li>
+
+      <li class="tl-item" tabindex="0">
+        <span class="tl-dot" aria-hidden="true">♡</span>
+        <div class="tl-card">
+          <div class="tl-meta"><span class="tl-date">fevereiro de 2022</span><span class="tl-ver">v3.1 · novo integrante</span></div>
+          <h3>Chegou o Marley</h3>
+          <p>Em fevereiro de 2022 tivemos nosso primeiro bichinho: Marley, nosso cachorro.</p>
+        </div>
+      </li>
+
+      <li class="tl-item" tabindex="0">
+        <span class="tl-dot" aria-hidden="true">♡</span>
+        <div class="tl-card">
+          <div class="tl-meta"><span class="tl-date">março de 2022</span><span class="tl-ver">v3.2 · nova integrante</span></div>
+          <h3>Chegou a Nevasca</h3>
+          <p>Em março do mesmo ano, a Nevasca, nossa gata — e a família ficou ainda mais completa.</p>
+        </div>
+      </li>
+
+      <li class="tl-item tl-now" tabindex="0">
+        <span class="tl-dot" aria-hidden="true">∞</span>
+        <div class="tl-card">
+          <div class="tl-meta"><span class="tl-date">hoje, em 2026</span><span class="tl-ver">v∞ · em execução</span></div>
+          <h3>Somos muito felizes</h3>
+          <p>E hoje, em 2026, somos muito felizes. <b>Te amo muito.</b></p>
+          <div class="tl-uptime">▸ tempo de execução juntos: <b id="dias-juntos">contando…</b> <span>desde 30/10/2016 — e contando para sempre ♥</span></div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ PERGUNTA FINAL ============ -->
+  <section aria-label="Pergunta final">
+    <div class="ask-card" id="ask-card">
+      <div class="fn">perguntaFinal.executar()</div>
+      <h2>Você sabe o quanto eu te amo?</h2>
+      <p class="ask-sub">Responde com sinceridade, amor. O sistema está de olho — e ele já sabe a resposta certa.</p>
+      <div class="ask-arena" id="ask-arena">
+        <button class="btn-sim" id="btn-sim" type="button">Sim ♥</button>
+        <button class="btn-nao" id="btn-nao" type="button">Não</button>
+      </div>
+      <div class="ask-taunt" id="ask-taunt" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ DECLARAÇÃO ============ -->
+  <section class="finale" id="finale" aria-label="Declaração final">
+    <div class="finale-grid">
+      <figure class="polaroid">
+        <span class="tape" aria-hidden="true"></span>
+        <div class="frame">
+          <img src="assets/foto-1.jpg" alt="Wally e Mayara abraçados e sorrindo" loading="lazy" />
+          <figcaption>// resultado final: <b>nós dois, sempre</b> ♥</figcaption>
+        </div>
+      </figure>
+      <div>
+        <div class="fn">✓ resposta correta registrada no sistema</div>
+        <h2>Então guarda isso, <em>meu amor</em>:</h2>
+        <p>Eu posso passar o dia inteiro resolvendo sistema, corrigindo erro e fazendo tudo funcionar para todo mundo. Mas o sistema mais importante da minha vida é um só: <b>nós dois</b>. E esse, eu faço questão de cuidar todos os dias.</p>
+        <p>Se um dia você duvidar do tamanho do que eu sinto, volta aqui e executa de novo. O medidor vai estourar outra vez — porque <b>o meu amor por você não cabe em porcentagem, não cabe em código e não cabe em tela nenhuma</b>. Ele só cabe aqui, do seu lado, para sempre.</p>
+        <p>Te amo hoje, te amo amanhã e te amo em todas as versões que a vida lançar da gente. Sem atualização que mude isso. Sem erro que apague. <b>Para sempre.</b></p>
+        <div class="signature">— Wally ♥</div>
+        <div class="finale-code">
+          <span class="ok">✓</span> sistema executado com sucesso<br>
+          <span class="ok">✓</span> amor medido: excedeu todos os limites<br>
+          <span class="ok">✓</span> validade: para sempre · renovação: automática, todo dia
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    // sistema_do_amor.exe — desenvolvido por <b>Wally</b>, dedicado à <b>Mayara</b><br>
+    // nenhum coração foi machucado na execução deste programa ♥
+  </footer>
+</main>
+
+<script src="assets/script.js" defer></script>
+</body>
+</html>
